@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 270" role="img" aria-labelledby="title">
+  <title id="title">Terminal Setup — a calmer, faster Bash experience</title>
+  <rect width="1200" height="270" rx="24" fill="#1a1b26"/><rect x="30" y="28" width="1140" height="214" rx="15" fill="#24283b" stroke="#414868"/>
+  <circle cx="62" cy="56" r="7" fill="#f7768e"/><circle cx="85" cy="56" r="7" fill="#e0af68"/><circle cx="108" cy="56" r="7" fill="#9ece6a"/>
+  <text x="65" y="128" fill="#7aa2f7" font-family="monospace" font-weight="bold" font-size="42">terminal / setup</text>
+  <text x="65" y="170" fill="#bb9af7" font-family="monospace" font-size="21">a calmer, faster Bash experience</text>
+  <text x="65" y="207" fill="#9ece6a" font-family="monospace" font-size="22">❯</text><rect x="92" y="188" width="12" height="22" fill="#c0caf5"/>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 770" role="img" aria-labelledby="title desc">
+  <title id="title">Terminal tools illustrated preview</title>
+  <desc id="desc">Illustrative examples of eza listings, fzf search, zoxide navigation and bat syntax highlighting.</desc>
+  <rect width="1120" height="770" rx="24" fill="#1a1b26"/>
+  <rect x="25" y="25" width="1070" height="720" rx="18" fill="#24283b" stroke="#414868"/>
+  <circle cx="58" cy="57" r="7" fill="#f7768e"/><circle cx="81" cy="57" r="7" fill="#e0af68"/><circle cx="104" cy="57" r="7" fill="#9ece6a"/>
+  <text x="140" y="64" fill="#a9b1d6" font-family="monospace" font-size="17">bash — everyday tools</text>
+  <rect x="55" y="98" width="487" height="265" rx="12" fill="#1a1b26"/>
+  <text x="78" y="135" fill="#7aa2f7" font-family="sans-serif" font-size="21" font-weight="bold">EZA · listings and trees</text>
+  <text x="78" y="179" fill="#9ece6a" font-family="monospace" font-size="18">❯ lt</text>
+  <text x="78" y="213" fill="#7aa2f7" font-family="monospace" font-size="18">project/</text>
+  <text x="78" y="243" fill="#c0caf5" font-family="monospace" font-size="18">├── src/</text>
+  <text x="78" y="273" fill="#c0caf5" font-family="monospace" font-size="18">├── tests/</text>
+  <text x="78" y="303" fill="#c0caf5" font-family="monospace" font-size="18">└── README.md</text>
+  <text x="78" y="339" fill="#737aa2" font-family="sans-serif" font-size="16">Understand a project at a glance.</text>
+  <rect x="578" y="98" width="487" height="265" rx="12" fill="#1a1b26"/>
+  <text x="601" y="135" fill="#bb9af7" font-family="sans-serif" font-size="21" font-weight="bold">FZF · search as you type</text>
+  <text x="601" y="179" fill="#9ece6a" font-family="monospace" font-size="18">❯ Ctrl-R</text>
+  <text x="601" y="215" fill="#7dcfff" font-family="monospace" font-size="18">❯ git status</text>
+  <text x="622" y="246" fill="#c0caf5" font-family="monospace" font-size="18">git switch main</text>
+  <text x="622" y="277" fill="#c0caf5" font-family="monospace" font-size="18">git log --oneline</text>
+  <text x="601" y="339" fill="#737aa2" font-family="sans-serif" font-size="16">Find commands and files faster.</text>
+  <rect x="55" y="386" width="487" height="265" rx="12" fill="#1a1b26"/>
+  <text x="78" y="423" fill="#9ece6a" font-family="sans-serif" font-size="21" font-weight="bold">ZOXIDE · jump back in</text>
+  <text x="78" y="470" fill="#9ece6a" font-family="monospace" font-size="18">❯ z atlas</text>
+  <text x="78" y="506" fill="#7aa2f7" font-family="monospace" font-size="18">~/projects/atlas</text>
+  <text x="78" y="541" fill="#9ece6a" font-family="monospace" font-size="18">❯</text>
+  <text x="78" y="627" fill="#737aa2" font-family="sans-serif" font-size="16">Return to frequently visited folders.</text>
+  <rect x="578" y="386" width="487" height="265" rx="12" fill="#1a1b26"/>
+  <text x="601" y="423" fill="#e0af68" font-family="sans-serif" font-size="21" font-weight="bold">BAT · readable previews</text>
+  <text x="601" y="470" fill="#9ece6a" font-family="monospace" font-size="18">❯ bat app.py</text>
+  <text x="601" y="507" fill="#737aa2" font-family="monospace" font-size="18">1</text><text x="636" y="507" fill="#bb9af7" font-family="monospace" font-size="18">def</text><text x="680" y="507" fill="#7aa2f7" font-family="monospace" font-size="18">greet(name):</text>
+  <text x="601" y="539" fill="#737aa2" font-family="monospace" font-size="18">2</text><text x="660" y="539" fill="#bb9af7" font-family="monospace" font-size="18">return</text><text x="746" y="539" fill="#9ece6a" font-family="monospace" font-size="18">f&quot;Hello, {name}&quot;</text>
+  <text x="601" y="627" fill="#737aa2" font-family="sans-serif" font-size="16">Read code with syntax highlighting.</text>
+  <text x="56" y="707" fill="#737aa2" font-family="sans-serif" font-size="15">Illustration — output, icons and colors vary with your environment.</text>
+</svg>

@@ -1,0 +1,61 @@
+add_newline = false
+format = "$directory$git_branch$git_status$python$nodejs$rust$golang$java$package$gcloud$cmd_duration$status\n$character"
+scan_timeout = 20
+command_timeout = 500
+[directory]
+style = "bold #7aa2f7"
+read_only = " [read-only]"
+truncation_length = 3
+truncate_to_repo = false
+format = "[dir $path]($style)[$read_only]($read_only_style) "
+[git_branch]
+symbol = "git: "
+style = "#bb9af7"
+format = "[$symbol$branch(:$remote_branch)]($style) "
+[git_status]
+style = "#e0af68"
+format = '([$all_status$ahead_behind]($style) )'
+modified = ' M${count}'
+staged = ' +${count}'
+untracked = ' ?${count}'
+deleted = ' D${count}'
+renamed = ' R${count}'
+conflicted = ' !${count}'
+ahead = ' ahead:${count}'
+behind = ' behind:${count}'
+diverged = ' diverged:${ahead_count}/${behind_count}'
+[python]
+symbol = "py: "
+format = '[${symbol}${version}( ($virtualenv))]($style) '
+style = "#9ece6a"
+[nodejs]
+symbol = "node: "
+style = "#9ece6a"
+[rust]
+symbol = "rust: "
+style = "#ff9e64"
+[golang]
+symbol = "go: "
+style = "#7dcfff"
+[java]
+symbol = "java: "
+style = "#ff9e64"
+[package]
+symbol = "pkg: "
+style = "#bb9af7"
+[gcloud]
+symbol = "gcp: "
+style = "#7dcfff"
+format = '[$symbol$project]($style) '
+[cmd_duration]
+min_time = 2000
+style = "#e0af68"
+format = '[time: $duration]($style) '
+[status]
+disabled = false
+symbol = "exit:"
+style = "bold #f7768e"
+format = '[$symbol $status]($style) '
+[character]
+success_symbol = '[>](bold #9ece6a)'
+error_symbol = '[>](bold #f7768e)'
